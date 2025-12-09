@@ -1,0 +1,1218 @@
+package com.abc;
+
+// method , variable, constructor , block
+
+public class Demo {
+	void add() {
+		System.out.println("I am from  add method "+(2+3));
+	}
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.add();
+		System.out.println("I am from  "+(2+3));
+	}
+
+}
+
+
+package com.abc;
+
+// method , variable, constructor , block
+
+public class Demo {
+	void add() {
+		System.out.println("I am from  add method "+(2+3));
+	}
+    public Demo(int a ) {
+    	System.out.println("I am from constructor "+(2+3));
+
+    }
+	
+	public static void main(String[] args) {
+		Demo dd = new Demo(4);
+		dd.add();
+	//	dd.Demo();
+	}
+
+}
+package com.abc;
+
+// method , variable, constructor , block
+
+public class Demo {
+	
+	int c =19;
+static	int d =19;
+	void add() {
+		int a=10;		
+		System.out.println("I am from  add method "+a);
+		System.out.println("I am from  add method "+c);
+	}
+	public Demo() {
+   int a =20;
+   System.out.println("I am from  add constructor "+a);
+	}
+   
+	
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.add();
+		System.out.println(dd.c);
+		System.out.println(Demo.d);
+		System.out.println(d);
+	}
+
+}
+
+
+
+package com.abc;
+
+// method , variable, constructor , block
+
+public class Demo {
+	{
+		System.out.println("block");
+	}
+	static
+	{
+		System.out.println("static block");
+	}
+	public Demo() {
+		System.out.println(" construtor");
+	}
+	
+	
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+	}
+
+}
+
+
+
+package com.abc;
+// method , variable, constructor , block
+// OOPS   - code reusanbility . avoiding complex
+
+// Abstration
+
+// inheritance
+// ployemorphism
+// encapsulation
+
+
+abstract class Abc
+{
+  void 	addd()
+	{
+		System.out.println("assitoin"+(2+6));
+	}
+  abstract void div();
+}
+
+
+public class Demo extends Abc {
+   void div()
+   {
+	   System.out.println("division logic");
+   }
+   
+	  
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+         dd.addd();
+         dd.div();
+	    
+	    
+	    
+	    
+	    
+	    
+	}
+
+}
+// Boolean, byte , short , char , int , float , long , double, 
+//String (Immutable classs)
+// -128 TO 127
+
+
+package com.abc;
+abstract class Abc {
+	abstract void addd();
+	abstract void div();
+	abstract void mult();
+}
+
+abstract class Abcd extends Abc{
+	void addd() {
+		System.out.println("addition logiv");
+	}
+}
+abstract class Abcde extends Abcd{
+	void div() {
+		System.out.println("div  logiv");
+	}
+	void mult() {
+		System.out.println("multipl logiv");
+	}
+}
+
+public class Demo extends Abcde {
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.addd();
+		dd.div();
+		dd.mult();
+
+	}
+
+}
+
+// Boolean, byte , short , char , int , float , long , double, 
+//String (Immutable classs)
+// -128 TO 127
+
+
+<<<<<<<<<<<     PROJECT --- 1     >>>>>>>>>>>>>
+
+1)  create  2) Display 3) Raise sal  4) Exit 
+
+1)  Enter Name  
+2) Enter Age   20-60
+3) Enter Designation (P20  M25 T15)
+
+ 
+  y/N 
+
+2) name ,age salary and designation
+
+
+3)Enter the name of employe
+  how much percentage (1-10)
+
+4) Thank you for using appliaction
+
+
+
+
+
+package com.abc;
+
+class Abc
+{
+	void Asthama()
+	{
+		System.out.println("i am having asthama ");
+	}
+}
+class Abcd extends Abc
+{
+	void bp()
+	{
+		System.out.println("i am having BP");
+	}
+}
+
+public class Demo extends Abcd {
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+	dd.Asthama();
+	dd.bp();
+
+	}
+
+}
+// Boolean, byte , short , char , int , float , long , double, 
+//String (Immutable classs)
+// -128 TO 127
+
+
+package com.abc;
+
+class Abc
+{
+	void Asthama()
+	{
+		System.out.println("i am having asthama ");
+	}
+}
+class Abcd extends Abc
+{
+	void bp()
+	{
+		System.out.println("i am having BP");
+	}
+}
+
+public class Demo extends Abc {
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+	dd.Asthama();
+	dd.bp();
+
+	}
+
+}
+// Boolean, byte , short , char , int , float , long , double, 
+//String (Immutable classs)
+// -128 TO 127
+
+
+
+package com.abc;
+
+
+public class Demo  {
+
+	  void add()
+	  {
+		  System.out.println("add");
+	  }
+	
+	  void add(int a)
+	  {
+		  System.out.println("add" +a);
+	  }
+	  
+	
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.add();
+		dd.add(3);
+
+	}
+
+}
+// Boolean, byte , short , char , int , float , long , double, 
+//String (Immutable classs)
+// -128 TO 127
+
+
+package com.abc;
+
+// Akash  (BE) PTU
+// promsie  marry the () family// proprty )
+
+class Akash {
+	void property() {
+		System.out.println("this is property");
+	}
+
+	void marry() {
+		System.out.println("family selection");
+	}
+}
+public class Demo extends Akash {
+
+	void marry() {
+		System.out.println("campus selection");
+	}
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.marry();
+		dd.property();
+	}
+
+}
+
+
+
+
+package com.abc;
+
+public class Demo {
+
+	int a = 10;
+	int b = 20;
+
+	void add(int a, int b) {
+		System.out.println(a+b);
+		System.out.println(this.a+this.b);
+	}
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+           dd.add(2,3);
+	}
+}
+
+
+
+
+
+package com.abc;
+
+public class Demo {
+
+	int a;
+	int b;
+	void add(int c, int d) {
+		a = c;
+		b = d;
+	}
+	void div() {
+		System.out.println(" thank you " + (a + b));
+
+	}
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.add(2, 3);
+		dd.div();
+	}
+}
+
+
+
+
+
+int a=10, b=20;
+
+
+package com.abc;
+
+public class Demo {
+
+	int a;
+	int b;
+	void add(int a, int b) {
+		this.a = a;
+		this.b = b;
+	}
+	void div() {
+		System.out.println(" thank you " + (a + b));
+
+	}
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.add(2, 3);
+		dd.div();
+	}
+}
+
+
+
+
+
+package com.abc;
+
+public class Demo {
+
+	void m1()
+	{
+		this.m2();
+		System.out.println("m1");
+	}
+	void m2()
+	{
+		System.out.println("m2");
+	}
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.m1();
+	}
+}
+
+
+
+
+package com.abc;
+
+public class Demo {
+
+	public Demo() {
+		this(3);
+		System.out.println("constructor");
+	}
+
+	public Demo(int a) {
+		System.out.println(" Parametrised constructor");
+
+	}
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		
+
+	}
+}
+
+
+
+
+package com.abc;
+
+class Abc
+{
+   int a =10;
+   int b=20;
+	
+}
+public class Demo extends Abc{
+   int a=11;
+   int b= 21;
+   void add(int a , int b)
+   {
+         System.out.println(a+b);
+         System.out.println(this.a+this.b);
+         System.out.println(super.a+super.b);
+   }		   
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+	    dd.add(2, 3);	
+
+	}
+}
+
+
+package com.abc;
+
+
+class Abc
+{
+ void m1()
+ {
+	 System.out.println("Mehtod m1 form parent class");
+ }
+ 
+}
+public class Demo extends Abc{
+   
+	 void m1()
+	 {
+		 System.out.println("Mehtod m1 form child class");
+	 }
+		
+	 void m2()
+	 {
+		 this.m1();
+		 super.m1();
+		 System.out.println("Mehtod m2 form child class");
+	 }
+
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.m2();
+	    
+
+	}
+}
+
+
+
+
+package com.abc;
+
+class Abc {
+	private int a;
+	public int getA() {
+		return a;
+	}
+	public void setA(int a) {
+		this.a = a;
+	}
+
+}
+
+public class Demo extends Abc {
+	public static void main(String[] args) {
+		Demo dd = new Demo();
+		dd.setA(22);
+		int xyz = dd.getA();
+		System.out.println(xyz);
+	}
+}
+
+
+
+package com.abc;
+
+
+
+public class Demo  {
+	public static void main(String[] args) {
+       try {
+		System.out.println(10/0);
+	} catch (Exception e) {
+
+   System.out.println("Exception raised");
+	}
+	
+	}
+}
+
+
+
+package com.abc;
+
+
+public class Demo  {
+	public static void main(String[] args) {
+       try {
+		System.out.println(10/0);
+	} catch (Exception e) {
+
+   System.out.println("Exception raised");
+	}
+	
+	}
+}
+
+
+
+
+package com.abc;
+
+public class Demo {
+	public static void main(String[] args) {
+		try {
+
+			System.out.println(10 / 2);
+			System.out.println("dfghjkjfdfg");
+			int a[] = { 10, 20, 30 };
+			System.out.println(a[0]);
+			System.out.println(a[1]);
+			System.out.println(a[2]);
+			 System.out.println(a[3]);
+		} catch (ArrayIndexOutOfBoundsException e) {
+
+			System.out.println("Array index raised" + e);
+		} catch (ArithmeticException e) {
+
+			System.out.println("Arithematic raised" + e);
+		}
+
+	}
+}
+
+
+
+
+
+package com.abc;
+
+import java.util.Iterator;
+
+// classs
+// runnable interface
+
+public class Demo extends Thread {
+	@Override
+	public void run() {
+		for (int i = 0; i < 5; i++) {
+			System.out.println("Hello" + i);		}
+	}
+
+	public static void main(String[] args) {
+		Demo bb = new Demo();
+		bb.start();
+		for (int i = 0; i < 5; i++) {
+			System.out.println("main" + i);
+
+		}
+
+	}
+}
+
+try{
+int a ="dfsd";
+} catch
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//program to create a new thread by extending class Thread
+class MyThread extends Thread
+{
+	public void run() // step 1 define a thread
+	{
+		System.out.println("Begin of child thread");
+		m1();
+		System.out.println("End of child thread");
+	}
+	void m1()
+	{
+		System.out.println("Begin of m1");
+		m2();
+		System.out.println("End of m1");
+	}	
+	void m2()
+	{
+		System.out.println("Begin of m2");
+		System.out.println("End of m2");
+	}
+}
+
+public class Ex2ExtendsThreadDemo 
+{
+	public static void main(String[] args)
+	{
+		System.out.println("Begin main");
+		MyThread mt = new MyThread(); // step 2 create a child thread or user thread
+		mt.start(); // step 3 start the thread
+		System.out.println("Back in main");
+		System.out.println("End main");
+	}
+}
+
+
+
+
+package com.abc;
+
+
+class MyRunnable implements Runnable
+{
+	public void run() 
+	{
+		System.out.println("Begin of child thread");
+		m1();
+		System.out.println("End of child thread");
+	}
+	
+	void m1()
+	{
+		System.out.println("Begin of m1");
+		m2();
+		System.out.println("End of m1");
+	}
+	
+	void m2()
+	{
+		System.out.println("Begin of m2");
+		System.out.println("End of m2");
+	}
+}
+
+public class Ex3ImplementsThreadDemo
+{
+	public static void main(String[] args) 
+	{
+		System.out.println("Begin main");
+		 MyRunnable mr = new MyRunnable(); // step 2 create an object of the class which implements Runnable 
+		Thread t = new Thread(mr); // step 3 create a thread & pass the runnable object to the constructor of class Thread
+		t.start(); // step 4 start the thread 
+		System.out.println("End main");
+	}
+}
+
+
+package com.abc;
+
+//program to create a new thread by extending class Thread
+class MyThread extends Thread
+{
+	public void run() // step 1 define a thread
+	{
+		System.out.println("Begin of child thread");
+		m1();
+		for (int i = 0; i < 10; i++) {
+			 System.out.println(" this is "+i); 	
+			}
+		System.out.println("End of child thread");
+	}
+	void m1()
+	{
+		System.out.println("Begin of m1");
+		m2();
+		System.out.println("End of m1");
+	}	
+	void m2()
+	{
+		System.out.println("Begin of m2");
+		System.out.println("End of m2");
+	}
+}
+public class Ex2ExtendsThreadDemo 
+{
+	public static void main(String[] args)
+	{
+	//	System.out.println("Begin main");
+		MyThread mt = new MyThread(); // step 2 create a child thread or user thread
+		mt.start(); // step 3 start the thread
+		
+		for (int i = 0; i < 10; i++) {
+		 System.out.println("sdfas"+i); 	
+		}
+//		System.out.println("Back in main");
+//		System.out.println("End main");
+	}
+}
+
+
+
+
+
+
+
+package com.abc;
+
+interface i1 {
+abstract	void m1();
+}
+
+public class TEest implements i1 {
+	@Override
+	public void m1() {
+		// TODO Auto-generated method stub
+		System.out.println("asdfasdfasd");
+	}
+
+	public static void main(String[] args) {
+		TEest bb = new TEest();
+		bb.m1();
+	}
+
+}
+
+
+
+package com.abc;
+
+interface i1 {
+abstract	void m1();
+}
+
+interface i2 {
+abstract	void m2();
+}
+
+class Abc
+{
+	public void m3() {
+		// TODO Auto-generated method stub
+		System.out.println("from methodd m3");
+	}
+	}
+
+public class TEest extends Abc implements i1 ,i2, {
+	@Override
+	public void m1() {
+		// TODO Auto-generated method stub
+		System.out.println("asdfasdfasd");
+	}
+	@Override
+	public void m2() {
+		// TODO Auto-generated method stub
+		System.out.println("another method");
+		
+	}
+
+	public static void main(String[] args) {
+		TEest bb = new TEest();
+		bb.m1();
+		bb.m2();
+		
+	}
+}
+
+
+
+package Hello.c;
+
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class WriteToFile {
+    public static void main(String[] args) {
+        try {
+            FileWriter fw = new FileWriter("D:/All tutorials/01)-JAVA-(java - data base- spring-hibernate)/1)Core Java/Core/02- Programs/C-Examples/Module 1/01 Core Java/corejavaexamples/iopackage/01ioprograms/src/Hello/c/demo.txt"); // creates file if not exists
+            fw.write("Hello, this is a sample text written using File IO.\n");
+            fw.write("Java FileWriter makes writing to files easy.");
+            fw.close(); // close the stream
+            System.out.println("Data written to file successfully!");
+        } 
+        catch (IOException e) {
+            System.out.println("Error occurred: " + e.getMessage());
+        }
+    }
+}
+
+
+
+
+
+
+
+package Hello.c;
+
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+
+public class ReadFromFile {
+    public static void main(String[] args) {
+        try {
+            BufferedReader br = new BufferedReader(new FileReader("D:/All tutorials/01)-JAVA-(java - data base- spring-hibernate)/1)Core Java/Core/02- Programs/C-Examples/Module 1/01 Core Java/corejavaexamples/iopackage/01ioprograms/src/Hello/c/demo.txt")); // creates file if not exists"));
+            String line;
+
+            System.out.println("---- File Content ----");
+            while ((line = br.readLine()) != null) {
+                System.out.println(line);
+            }
+
+            br.close();
+        } 
+        catch (IOException e) {
+            System.out.println("Error occurred: " + e.getMessage());
+        }
+    }
+}
+
+package com.anand;
+
+import java.sql.Connection;
+import java.sql.DatabaseMetaData;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+
+public class JdbcOracleDemo {
+	public static void main(String[] args) {
+		
+		try {
+			// step 1: load the database driver
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			System.out.println("Driver is loaded....");
+			
+			// step 2 : get the database connection
+			Connection con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE", "system", "anand");
+			System.out.println("Got database connection....");
+			
+			// step 3: create the statement
+			Statement st = con.createStatement();
+			
+			// step 4: execute the sql query
+			ResultSet rs = st.executeQuery("SELECT * FROM EMP");
+			
+			// step 5: process the results
+			while(rs.next())
+			{
+			int id = rs.getInt(1);
+			String name = rs.getString(2);
+			int sal = rs .getInt("SALARY");
+			System.out.println(id + "\t" + name +"\t" + sal);
+			}
+			
+			rs.close();
+			st.close();
+			con.close();
+			
+		} catch (ClassNotFoundException e) {
+			System.out.println("Exception caught...." + e);
+			e.printStackTrace();
+		} catch (SQLException e) {
+			System.out.println("Exception caught...." + e);
+			e.printStackTrace();
+		}
+
+	}
+
+}
+
+
+
+
+
+package com.anand;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+
+public class Demo {
+	public static void main(String[] args) {
+
+		try {
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			System.out.println("Driver is loaded");
+			Connection con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE", "system","anand");
+			System.out.println("Got database connection");
+			Statement st = con.createStatement();
+			st.execute("INSERT INTO EMP(EMP_ID, NAME, SALARY)VALUES(106,'KUMAR', 6000)");
+			st.execute("INSERT INTO EMP(EMP_ID, NAME, SALARY)VALUES(107,'RAMA', 7000)");
+			
+			ResultSet rs = st.executeQuery("SELECT * FROM EMP");
+			
+			while(rs.next())
+			{
+			int id = rs.getInt(1);
+			String name = rs.getString(2);
+			int sal = rs .getInt("SALARY");
+			System.out.println(id + "\t" + name +"\t" + sal);
+			}
+			
+			rs.close();
+			st.close();
+			con.close();
+		} catch (ClassNotFoundException e) {
+			System.out.println("Exception caught : " + e);
+		} catch (SQLException e) {
+			System.out.println("Exception caught : " + e);
+		}
+	}
+
+}
+
+
+
+Different methods provided for execution of SQL queries which are present in Statement and sub-interfaces of Statement (PreparedStatement and CallableStatement)
+1.	boolean execute(String sql); (CRUD)
+2.	int executeUpdate(String sql);(CUD)
+3.	int[] executeBatch();(CUD)
+4.	ResultSet executeQuery(String sql);(R)
+
+1.	boolean execute (String sql):-  (CRUD).Executes a SQL statement that may return multiple results.
+If the query is of type insert, update or delete then it is always false because it does not return any values to the java program. If the query is of type select then return type is always true because select will return values to java program.
+2.	int executeUpdate(String sql):-(CUD)returns a number value which represents the number of rows getting affected on execution of the sql query. It is always 0 for a select query because selecting or reading does not affect any rows in the database.
+3.	int[] executeBatch():- (CUD)It is used for doing batch updates or it is used to submit multiple sql queries at once to database. It returns an array of int, each index containing a number value which indicates number of rows getting affected on execution of every query. We can do only three operations with batch updates but cannot write select queries.
+Batch updates avoids multiple calls between application and database, because of this network traffic will be reduced and performance of the application will be increased.
+4.	ResultSet executeQuery(String sql):- (R)It is used to execute select sql statements. When you use executeQuery() for executing select statements, it returns ResultSet object which is capable of storing multiple rows and columns returned by select sql statement.
+We cannot write insert, update, delete queries using executeQuery() because these queries cannot generate ResultSet, due to which Exception gets created and program terminates.
+	
+
+
+
+package com.anand;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+
+public class Demo {
+	public static void main(String[] args) {
+
+		try {
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			System.out.println("Driver is loaded");
+			Connection con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE", "system","anand");
+			System.out.println("Got database connection");
+			Statement st = con.createStatement();
+			st.execute("INSERT INTO EMP(EMP_ID, NAME, SALARY)VALUES(106,'KUMAR', 6000)");
+			st.execute("INSERT INTO EMP(EMP_ID, NAME, SALARY)VALUES(107,'RAMA', 7000)");
+			
+			ResultSet rs = st.executeQuery("SELECT * FROM EMP");
+			
+			while(rs.next())
+			{
+			int id = rs.getInt(1);
+			String name = rs.getString(2);
+			int sal = rs .getInt("SALARY");
+			System.out.println(id + "\t" + name +"\t" + sal);
+			}
+			
+			rs.close();
+			st.close();
+			con.close();
+		} catch (ClassNotFoundException e) {
+			System.out.println("Exception caught : " + e);
+		} catch (SQLException e) {
+			System.out.println("Exception caught : " + e);
+		}
+	}
+
+}
+
+
+
+
+
+
+package com.anand;
+
+import java.sql.Connection;
+import java.sql.DatabaseMetaData;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+
+public class JdbcOracleDemo {
+	public static void main(String[] args) {
+		
+		try {
+			// step 1: load the database driver
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			System.out.println("Driver is loaded....");
+			
+			// step 2 : get the database connection
+			Connection con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE", "system", "anand");
+			System.out.println("Got database connection....");
+			
+			// step 3: create the statement
+			Statement st = con.createStatement();
+			
+			// step 4: execute the sql query
+			ResultSet rs = st.executeQuery("SELECT * FROM EMP");
+			
+			// step 5: process the results
+			while(rs.next())
+			{
+			int id = rs.getInt(1);
+			String name = rs.getString(2);
+			int sal = rs .getInt("SALARY");
+			System.out.println(id + "\t" + name +"\t" + sal);
+			}
+			
+			rs.close();
+			st.close();
+			con.close();
+			
+		} catch (ClassNotFoundException e) {
+			System.out.println("Exception caught...." + e);
+			e.printStackTrace();
+		} catch (SQLException e) {
+			System.out.println("Exception caught...." + e);
+			e.printStackTrace();
+		}
+
+	}
+}
+
+
+package com.cluster;
+
+import java.sql.CallableStatement;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Types;
+
+
+public class CallableStatementDemo {
+
+	public static void main(String[] args) {
+		Connection con = null;
+		CallableStatement cst1 = null;
+		CallableStatement cst2 = null;
+		
+		try {
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			System.out.println("Driver is loaded");
+			con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE", "system","anand");
+			System.out.println("got database connection");
+
+			cst1 = con.prepareCall("{CALL PROC1(101)}");
+			//cst1.setInt(1,102);
+			int p= cst1.executeUpdate();
+			System.out.println("Value of p is : " + p);
+			
+			cst2 = con.prepareCall("{CALL PROC2(?,?,?)}");
+			cst2.setInt(1,104);
+			cst2.registerOutParameter(2,Types.INTEGER);
+			cst2.registerOutParameter(3,Types.INTEGER);
+			int q= cst2.executeUpdate();
+			int t = cst2.getInt(2);
+			int a = cst2.getInt(3);
+
+			System.out.println("Value of q is : " + q);
+			System.out.println("Total marks is : " + t);
+			System.out.println("Average marks is : " + a);
+			
+		} catch (ClassNotFoundException e) {
+			System.out.println("Exception caught : " + e);
+			e.printStackTrace();
+		} catch (SQLException e) {
+			System.out.println("Exception caught : " + e);
+			e.printStackTrace();
+		} 
+		finally {
+			try {
+				if (cst1 != null) {
+					cst1.close();
+				}
+				
+				if (cst2 != null) {
+					cst2.close();
+				}
+				
+				if (con != null) {
+					con.close();
+				}
+			} catch (SQLException e) {
+				System.out.println("Error in closing resources: " + e);
+				e.printStackTrace();
+			}
+		}
+	}
+}
+
+
+
+CREATE TABLE STUDENT(SID NUMBER(5),NAME VARCHAR2(10),M1 NUMBER(5),M2 NUMBER (5),M3 NUMBER(5), TOTAL NUMBER(5),AVERAGE NUMBER(5));
+
+INSERT INTO STUDENT (SID,NAME,M1,M2,M3)VALUES(101,'AAA',40,50,60);
+
+INSERT INTO STUDENT (SID,NAME,M1,M2,M3)VALUES(102,'BBB',50,60,70);
+
+INSERT INTO STUDENT (SID,NAME,M1,M2,M3)VALUES(103,'CCC',60,70,80);
+
+INSERT INTO STUDENT (SID,NAME,M1,M2,M3)VALUES(104,'DDD',45,55,60);
+
+INSERT INTO STUDENT (SID,NAME,M1,M2,M3)VALUES(105,'EEE',10,20,30);
+
+SELECT * FROM STUDENT;
+
+/******* creating stored procedure with name PROC1 *******/
+
+CREATE OR REPLACE PROCEDURE PROC1 (ID NUMBER)
+AS 
+M1 NUMBER;
+M2 NUMBER;
+M3 NUMBER;
+T NUMBER;
+A NUMBER;
+BEGIN
+SELECT M1,M2,M3 INTO M1,M2,M3 FROM STUDENT WHERE SID=ID;
+T := M1+M2+M3;
+A := T/3;
+UPDATE STUDENT SET TOTAL=T, AVERAGE=A WHERE SID=ID;
+END;
+
+
+/******* creating stored procedure with name PROC2 *******/
+
+CREATE OR REPLACE PROCEDURE PROC2 (ID IN NUMBER,T OUT NUMBER, A OUT NUMBER)
+AS 
+M1 NUMBER;
+M2 NUMBER;
+M3 NUMBER;
+BEGIN
+SELECT M1,M2,M3 INTO M1,M2,M3 FROM STUDENT WHERE SID=ID;
+T := M1+M2+M3;
+A := T/3;
+UPDATE STUDENT SET TOTAL=T, AVERAGE=A WHERE SID=ID;
+END;
+
+
+
+
+
+
+
